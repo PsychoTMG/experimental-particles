@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: aliceblue;
+
+}
+
+#world {
+    padding: 30px;
+    background-color: #1e1e1e;
+    border-radius: 10px;
+}
+
+#canvas {
+    background-color: black;
+    border: 5px dashed rgb(80, 78, 82);
+    display: block;
+    width: calc(100vw - 60px);
+    height: calc(100vh - 60px);
+}
+
+#settings {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+}
