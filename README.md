@@ -16,7 +16,7 @@
 ## Как запустить
 1. Склонируйте репозиторий:
    ```bash
-   git clone [https://github.com/.git](https://github.com/.git)
+git clone https://github.com/PsychoTMG/particle-simulation.git
    ```
 Откройте файл index.html в любом браузере.
 
