@@ -178,3 +178,6 @@ canvas.addEventListener('click', (e) => {
     const y = e.clientY
     console.log(x, y)
 })
+
+
+
